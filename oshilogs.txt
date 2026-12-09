@@ -12,39 +12,35 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Kayna =====
-[1]Kayna       |13:54:40 | 08-12-2026| login OK @kaynemelany | score=4360 rank=1219
-[1]Kayna       |13:54:40 | 08-12-2026| serverTime=2026-12-08T13:54:40.000Z local=2026-12-08T13:54:40.932Z
+[1]Kayna       |15:53:41 | 09-12-2026| login OK @kaynemelany | score=4400 rank=1178
+[1]Kayna       |15:53:41 | 09-12-2026| serverTime=2026-12-09T15:53:40.000Z local=2026-12-09T15:53:41.245Z
 --> [1]Kayna menjalankan: Claim Daily
-[1]Kayna       |13:54:42 | 08-12-2026| daily: OK +10 poin score=4370
---> [1]Kayna menjalankan: Auto All Tasks (3 pending)
-[1]Kayna       |13:54:43 | 08-12-2026| [1/3] 504d851f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"504d851f-9726-4be2-a815-629702e3ac51","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213029300198982 | proof=https://x.com/kaynemelany/status/2130299658704055943
-[1]Kayna       |13:54:43 | 08-12-2026| delay 10s...
-[1]Kayna       |13:54:54 | 08-12-2026| [2/3] fbadb2a5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"504d851f-9726-4be2-a815-629702e3ac51","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213029300198982 | proof=https://x.com/kaynemelany/status/2130299584281145698
-[1]Kayna       |13:54:54 | 08-12-2026| delay 10s...
-[1]Kayna       |13:55:07 | 08-12-2026| [3/3] bdc9dfa9 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"504d851f-9726-4be2-a815-629702e3ac51","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213029300198982 | proof=https://x.com/kaynemelany/status/2130299513408192090
-[1]Kayna       |13:55:07 | 08-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Kayna       |13:55:08 | 08-12-2026| [1/1] 504d851f (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"504d851f-9726-4be2-a815-629702e3ac51","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2130293001989824 | proof=https://x.com/kaynemelany/status/2130299704188705997
+[1]Kayna       |15:53:42 | 09-12-2026| daily: OK +10 poin score=4410
+--> [1]Kayna menjalankan: Auto All Tasks (1 pending)
+[1]Kayna       |15:53:44 | 09-12-2026| [1/1] 8e9b6965 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8e9b6965-af6f-4454-85aa-00cd79884016","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213050098570568 | proof=https://x.com/kaynemelany/status/2130692040460785731
+[1]Kayna       |15:53:44 | 09-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Kayna       |15:53:44 | 09-12-2026| [1/1] 8e9b6965 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"8e9b6965-af6f-4454-85aa-00cd79884016","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2130500985705681 | proof=https://x.com/kaynemelany/status/2130691983063707891
 --> [1]Kayna menjalankan: Watch Anime
-[1]Kayna       |13:55:08 | 08-12-2026| watch: semua video sudah completed
+[1]Kayna       |15:53:45 | 09-12-2026| watch: semua video sudah completed
 --> [1]Kayna menjalankan: Read Article
-[1]Kayna       |13:55:10 | 08-12-2026| news: 38/38 artikel selesai dibaca
-[1]Kayna       |13:55:10 | 08-12-2026| mint eligibility: {"userId":"1710987449961443328","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
-[1]Kayna       |13:55:10 | 08-12-2026| news: semua artikel sudah dibaca
+[1]Kayna       |15:53:46 | 09-12-2026| news: 38/38 artikel selesai dibaca
+[1]Kayna       |15:53:47 | 09-12-2026| mint eligibility: {"userId":"1710987449961443328","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Kayna       |15:53:47 | 09-12-2026| news: semua artikel sudah dibaca
 --> [1]Kayna menjalankan: Quiz Anime
 --> [1]Kayna menjalankan: Music Missions (realtime, bisa lama!)
-[1]Kayna       |13:55:11 | 08-12-2026| music: kedua misi sudah tercapai, stop
-[1]Kayna       |13:55:12 | 08-12-2026| mission music-listens-10: sudah diklaim
-[1]Kayna       |13:55:12 | 08-12-2026| mission music-minutes-30: sudah diklaim
-[1]Kayna       |13:55:12 | 08-12-2026| mission anime-completed-3: sudah diklaim
+[1]Kayna       |15:53:48 | 09-12-2026| music: kedua misi sudah tercapai, stop
+[1]Kayna       |15:53:49 | 09-12-2026| mission music-listens-10: sudah diklaim
+[1]Kayna       |15:53:49 | 09-12-2026| mission music-minutes-30: sudah diklaim
+[1]Kayna       |15:53:49 | 09-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Kayna menjalankan: Claim Missions
-[1]Kayna       |13:55:12 | 08-12-2026| mission music-listens-10: sudah diklaim
-[1]Kayna       |13:55:12 | 08-12-2026| mission music-minutes-30: sudah diklaim
-[1]Kayna       |13:55:12 | 08-12-2026| mission anime-completed-3: sudah diklaim
+[1]Kayna       |15:53:49 | 09-12-2026| mission music-listens-10: sudah diklaim
+[1]Kayna       |15:53:49 | 09-12-2026| mission music-minutes-30: sudah diklaim
+[1]Kayna       |15:53:49 | 09-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Kayna menjalankan: Check Eligibility
 
 --- eligibility [1]Kayna ---
-  @kaynemelany | score=4360 rank=1219
-  tasks    [#############-------] 5/8
+  @kaynemelany | score=4400 rank=1178
+  tasks    [#################---] 5/6
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -55,17 +51,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Kayna menjalankan: Read Manga
-[1]Kayna       |13:55:14 | 08-12-2026| manga: 0/13 chapter belum completed
+[1]Kayna       |15:53:55 | 09-12-2026| manga: 0/13 chapter belum completed
 --> [1]Kayna menjalankan: Get Gift
-[1]Kayna       |13:55:16 | 08-12-2026| gift: 3/12 belum diterima
-[1]Kayna       |13:55:16 | 08-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Kayna       |13:55:19 | 08-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Kayna       |13:55:21 | 08-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kayna       |15:53:57 | 09-12-2026| gift: 3/12 belum diterima
+[1]Kayna       |15:53:58 | 09-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kayna       |15:54:01 | 09-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kayna       |15:54:03 | 09-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Kayna menjalankan: Setup Profile
-[1]Kayna       |13:55:24 | 08-12-2026| profile: bio="https://x.com/kaynemelany" fav=yuki rewardAt=1791685763
-[1]Kayna       |13:55:24 | 08-12-2026| profile: bonus sudah diklaim, skip
+[1]Kayna       |15:54:06 | 09-12-2026| profile: bio="https://x.com/kaynemelany" fav=yuki rewardAt=1791685763
+[1]Kayna       |15:54:06 | 09-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Kayna menjalankan: Bind Wallet
-[1]Kayna       |13:55:24 | 08-12-2026| wallet: sudah terikat GbMeCxvcxf... (solana)
+[1]Kayna       |15:54:06 | 09-12-2026| wallet: sudah terikat GbMeCxvcxf... (solana)
 
 == RINGKASAN ==
-- Kayna: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Kayna: daily=claimed | tasks OK 2/2 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
